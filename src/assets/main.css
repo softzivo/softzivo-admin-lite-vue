@@ -1,0 +1,129 @@
+@import "tailwindcss";
+@import "@fontsource-variable/hanken-grotesk";
+
+/* Every color in the panel comes from here. Change these to rebrand it. */
+:root {
+  color-scheme: light;
+  --canvas: #e9eef0;
+  --surface: #fbfcfc;
+  --sunken: #dfe6e9;
+  --past: #a9bbc3;
+  --line: #cbd5da;
+  --ink: #14252d;
+  --muted: #50646e;
+  --brand: #0a6570;
+  --brand-strong: #074b54;
+  --on-brand: #ffffff;
+  --brand-soft: #d3e7e8;
+  --good: #1c6b3c;
+  --good-soft: #d6ecdd;
+  --warn: #7d4e00;
+  --warn-soft: #fbe6bd;
+  --bad: #a52a20;
+  --bad-soft: #f8dcd8;
+  --side: #0b3b43;
+  --side-text: #c3dcdf;
+  --side-active: #ffffff;
+  --side-active-text: #0b3b43;
+  --chart-1: #0a6570;
+  --chart-2: #e0a030;
+  --chart-3: #c4563f;
+  --chart-4: #5b7f95;
+  --chart-5: #9db4bd;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #0f1c22;
+  --surface: #17272f;
+  --sunken: #20343d;
+  --past: #5b7884;
+  --line: #2f4650;
+  --ink: #e6eef0;
+  --muted: #9fb3bb;
+  --brand: #5cc3cc;
+  --brand-strong: #86d8df;
+  --on-brand: #08242a;
+  --brand-soft: #1c444b;
+  --good: #83d3a0;
+  --good-soft: #1b4029;
+  --warn: #f1c266;
+  --warn-soft: #463611;
+  --bad: #f5a097;
+  --bad-soft: #502521;
+  --side: #0a161b;
+  --side-text: #a9c0c6;
+  --side-active: #5cc3cc;
+  --side-active-text: #08242a;
+  --chart-1: #5cc3cc;
+  --chart-2: #e9b455;
+  --chart-3: #e58470;
+  --chart-4: #7ea6bd;
+  --chart-5: #50707e;
+}
+
+@theme inline {
+  --font-sans: "Hanken Grotesk Variable", system-ui, sans-serif;
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-past: var(--past);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-on-brand: var(--on-brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-side: var(--side);
+  --color-side-text: var(--side-text);
+  --color-side-active: var(--side-active);
+  --color-side-active-text: var(--side-active-text);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+}
+
+@layer base {
+  body {
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+
+  button:not(:disabled),
+  select {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
