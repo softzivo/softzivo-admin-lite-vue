@@ -2,6 +2,10 @@
 
 An admin panel for Vue 3.5, Vite 8 and Tailwind CSS 4: 15 pages, light and dark themes, charts without a chart library and no UI library. The sample company sells bicycle parts.
 
+**[Live demo](https://demo.softzivo.com/admin-lite-vue/)** · [Product page](https://softzivo.com/products/admin-lite-vue)
+
+[![The overview of the panel, with sales, orders and a chart](.github/screenshot.png)](https://demo.softzivo.com/admin-lite-vue/)
+
 | Page | What it shows |
 | --- | --- |
 | `/` | Sales, orders and late orders for 7 days, 30 days or 12 months, categories, low stock, best customers, activity |
@@ -49,6 +53,10 @@ Upload the `dist` folder to your host. The pages are drawn in the browser, so te
 ## Before you go live
 
 This is the front end only. The account forms accept anything and the pages are not protected. Add real authentication on your server first.
+
+## Other versions
+
+The same design is available for [Next.js](https://github.com/softzivo/softzivo-admin-lite), [Angular](https://github.com/softzivo/softzivo-admin-lite-angular) and [Bootstrap](https://github.com/softzivo/softzivo-admin-lite-bootstrap).
 
 ## License
 
